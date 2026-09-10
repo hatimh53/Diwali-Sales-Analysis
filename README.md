@@ -97,3 +97,6 @@ Product categories were analyzed to identify the most purchased categories.
 - Uttar Pradesh, Maharashtra, and Karnataka generated the highest sales.
 - Married women contributed significantly to overall sales.
 - Food, Clothing, and Electronics were among the top-selling categories.
+
+ 
+## ✨ If you found this project useful, feel free to explore the notebook and leave a star on the repo.
